@@ -1,0 +1,11 @@
+# 构建产物
+dist/
+build/
+*.zip.tmp
+
+# 编辑器 / 系统
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
